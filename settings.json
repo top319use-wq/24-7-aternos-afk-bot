@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "fourth2483",
+    "username": "Topofmine01",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "Gurpreet771387.aternos.me",
-    "port": 16477,
+    "ip": "Super327SMP.aternos.me",
+    "port": 42125,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -29,11 +29,11 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 124,
       "messages": [
         "I'm a regular player",
-        "Subscribe to SoloPlayz!",
-        "Want Cheap Premium MC Server? https://discord.gg/VRMUnDkf95"
+        "this is best smp!",
+        "share to ur friends this is bestsmp"
       ]
     },
     "chat-log": true,
